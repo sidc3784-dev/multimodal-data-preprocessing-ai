@@ -1,0 +1,26 @@
+{
+  "student_id_last_two_digits": 49,
+  "site_count": 6,
+  "site_ids_sorted": [
+    "SITE_01",
+    "SITE_02",
+    "SITE_03",
+    "SITE_04",
+    "SITE_05",
+    "SITE_06"
+  ],
+  "remainder_zero_based_index": 1,
+  "selected_site": "SITE_02",
+  "split_timestamp": "2026-03-14 00:00:00",
+  "training_fraction": 0.8,
+  "missing_value_method": "chronological forward fill; leading gaps use training-only median",
+  "negative_reading_assumption": "energy_kwh represents site consumption, so negative readings are treated as invalid",
+  "positive_high_readings": "flagged for review and retained; no automatic upper capping",
+  "outlier_method": "flag negative readings and positive readings above the training-only upper IQR fence; retain positive high readings; replace negative readings with missing before chronological forward fill",
+  "forecast_baseline": "previous-day (24-hour lag)",
+  "metrics": {
+    "MAE_kWh": 10.154401856148493,
+    "RMSE_kWh": 15.821750649021567,
+    "MAPE_percent_zero_actuals_excluded": 10.98124723769526
+  }
+}

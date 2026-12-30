@@ -1,0 +1,23 @@
+{
+  "total_records": 240,
+  "missing_or_blank_messages": 8,
+  "duplicate_messages_after_first": 121,
+  "issue_category_counts": {
+    "positive": 45,
+    "delivery_delay": 43,
+    "billing": 43,
+    "technical": 43,
+    "support": 30,
+    "damaged_item": 29,
+    "nan": 7
+  },
+  "selected_message_ids": [
+    "MSG0006",
+    "MSG0001",
+    "MSG0002",
+    "MSG0003",
+    "MSG0004"
+  ],
+  "meaning_preservation_example_id": "MSG0006",
+  "privacy_measure_demonstrated": "redaction of common email and phone formats in a separate sharing copy"
+}

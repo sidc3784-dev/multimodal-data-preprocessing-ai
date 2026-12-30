@@ -1,0 +1,241 @@
+message_id,original_message,cleaned_message,issue_category
+MSG0001,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0002,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0003,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0004,The app keeps crashing when I try to track my order.,The app keeps crashing when I try to track my order.,technical
+MSG0005,the item is broken and one part is missing from the box.,the item is broken and one part is missing from the box.,damaged_item
+MSG0006,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0007,THE PRODUCT QUALITY IS EXCELLENT AND WORKS AS EXPECTED.,THE PRODUCT QUALITY IS EXCELLENT AND WORKS AS EXPECTED.,positive
+MSG0008,My payment went through but the order still says unpaid.,My payment went through but the order still says unpaid.,billing
+MSG0009,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0010,the replacement arrived with the same defect again.,the replacement arrived with the same defect again.,damaged_item
+MSG0011,  I   cannot   reset   my   password   because   the   link   has   expired.  ,I cannot reset my password because the link has expired.,technical
+MSG0012,"The support agent resolved my issue quickly, thank you.","The support agent resolved my issue quickly, thank you.",positive
+MSG0013,Refund promised last week has not reached my account.!!!,Refund promised last week has not reached my account.!,billing
+MSG0014,THE COURIER LEFT THE PARCEL OUTSIDE IN THE RAIN.,THE COURIER LEFT THE PARCEL OUTSIDE IN THE RAIN.,delivery_delay
+MSG0015,the website shows a blank page after i click checkout.,the website shows a blank page after i click checkout.,technical
+MSG0016,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0017,The delivery arrived tw0 h0urs late and the b0x was wet.,The delivery arrived tw0 h0urs late and the b0x was wet.,delivery_delay
+MSG0018,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0019,"I was charged twice for the same order, please check. #urgent @support","I was charged twice for the same order, please check. #urgent @support",billing
+MSG0020,the app keeps crashing when i try to track my order.,the app keeps crashing when i try to track my order.,technical
+MSG0021,THE ITEM IS BROKEN AND ONE PART IS MISSING FROM THE BOX.,THE ITEM IS BROKEN AND ONE PART IS MISSING FROM THE BOX.,damaged_item
+MSG0022,  No   one   answered   the   support   call;   I   need   a   refund.  ,No one answered the support call; I need a refund.,support
+MSG0023,The product quality is excellent and works as expected. http://example.invalid/ticket,The product quality is excellent and works as expected. http://example.invalid/ticket,positive
+MSG0024,My payment went through but the order still says unpaid.,My payment went through but the order still says unpaid.,billing
+MSG0025,tracking has not changed for three days.,tracking has not changed for three days.,delivery_delay
+MSG0026,The replacement arrived with the same defect again.!!!,The replacement arrived with the same defect again.!,damaged_item
+MSG0027,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0028,"THE SUPPORT AGENT RESOLVED MY ISSUE QUICKLY, THANK YOU.","THE SUPPORT AGENT RESOLVED MY ISSUE QUICKLY, THANK YOU.",positive
+MSG0029,,,billing
+MSG0030,the courier left the parcel outside in the rain.,the courier left the parcel outside in the rain.,delivery_delay
+MSG0031,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,
+MSG0032,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0033,  The   delivery   arrived   two   hours   late   and   the   box   was   wet.  ,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0034,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0035,"I WAS CHARGED TWICE FOR THE SAME ORDER, PLEASE CHECK.","I WAS CHARGED TWICE FOR THE SAME ORDER, PLEASE CHECK.",billing
+MSG0036,The app keeps crashing when I try to track my order.,The app keeps crashing when I try to track my order.,technical
+MSG0037,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0038,No one answered the support call; I need a refund. #urgent @support,No one answered the support call; I need a refund. #urgent @support,support
+MSG0039,The product quality is excellent and works as expected.!!!,The product quality is excellent and works as expected.!,positive
+MSG0040,my payment went through but the order still says unpaid.,my payment went through but the order still says unpaid.,billing
+MSG0041,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0042,THE REPLACEMENT ARRIVED WITH THE SAME DEFECT AGAIN.,THE REPLACEMENT ARRIVED WITH THE SAME DEFECT AGAIN.,damaged_item
+MSG0043,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0044,"  The   support   agent   resolved   my   issue   quickly,   thank   you.  ","The support agent resolved my issue quickly, thank you.",positive
+MSG0045,refund promised last week has not reached my account.,refund promised last week has not reached my account.,billing
+MSG0046,The courier left the parcel outside in the rain. http://example.invalid/ticket,The courier left the parcel outside in the rain. http://example.invalid/ticket,delivery_delay
+MSG0047,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0048,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0049,THE DELIVERY ARRIVED TWO HOURS LATE AND THE BOX WAS WET.,THE DELIVERY ARRIVED TWO HOURS LATE AND THE BOX WAS WET.,delivery_delay
+MSG0050,the package came early and everything was packed carefully.,the package came early and everything was packed carefully.,positive
+MSG0051,"I was charged twice f0r the same 0rder, please check.","I was charged twice f0r the same 0rder, please check.",billing
+MSG0052,The app keeps crashing when I try to track my order.!!!,The app keeps crashing when I try to track my order.!,technical
+MSG0053,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0054,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0055,  the   product   quality   is   excellent   and   works   as   expected.  ,the product quality is excellent and works as expected.,positive
+MSG0056,  the   product   quality   is   excellent   and   works   as   expected.  ,the product quality is excellent and works as expected.,positive
+MSG0057,Tracking has not changed for three days. #urgent @support,Tracking has not changed for three days. #urgent @support,delivery_delay
+MSG0058,,,damaged_item
+MSG0059,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0060,"the support agent resolved my issue quickly, thank you.","the support agent resolved my issue quickly, thank you.",positive
+MSG0061,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,billing
+MSG0062,The courier left the parcel outside in the rain.,The courier left the parcel outside in the rain.,
+MSG0063,THE WEBSITE SHOWS A BLANK PAGE AFTER I CLICK CHECKOUT.,THE WEBSITE SHOWS A BLANK PAGE AFTER I CLICK CHECKOUT.,technical
+MSG0064,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0065,the delivery arrived two hours late and the box was wet.!!!,the delivery arrived two hours late and the box was wet.!,delivery_delay
+MSG0066,  The   package   came   early   and   everything   was   packed   carefully.  ,The package came early and everything was packed carefully.,positive
+MSG0067,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0068,The app keeps crashing when I try t0 track my 0rder.,The app keeps crashing when I try t0 track my 0rder.,technical
+MSG0069,The item is broken and one part is missing from the box. http://example.invalid/ticket,The item is broken and one part is missing from the box. http://example.invalid/ticket,damaged_item
+MSG0070,NO ONE ANSWERED THE SUPPORT CALL; I NEED A REFUND.,NO ONE ANSWERED THE SUPPORT CALL; I NEED A REFUND.,support
+MSG0071,The product quality is excellent and works as expected.,The product quality is excellent and works as expected.,positive
+MSG0072,My payment went through but the order still says unpaid.,My payment went through but the order still says unpaid.,billing
+MSG0073,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0074,The replacement arrived with the same defect again.,The replacement arrived with the same defect again.,damaged_item
+MSG0075,i cannot reset my password because the link has expired.,i cannot reset my password because the link has expired.,technical
+MSG0076,"The support agent resolved my issue quickly, thank you. #urgent @support","The support agent resolved my issue quickly, thank you. #urgent @support",positive
+MSG0077,  REFUND   PROMISED   LAST   WEEK   HAS   NOT   REACHED   MY   ACCOUNT.  ,REFUND PROMISED LAST WEEK HAS NOT REACHED MY ACCOUNT.,billing
+MSG0078,The courier left the parcel outside in the rain.!!!,The courier left the parcel outside in the rain.!,delivery_delay
+MSG0079,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0080,i have contacted support three times without a response.,i have contacted support three times without a response.,support
+MSG0081,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0082,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0083,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0084,THE APP KEEPS CRASHING WHEN I TRY TO TRACK MY ORDER.,THE APP KEEPS CRASHING WHEN I TRY TO TRACK MY ORDER.,technical
+MSG0085,the item is br0ken and 0ne part is missing fr0m the b0x.,the item is br0ken and 0ne part is missing fr0m the b0x.,damaged_item
+MSG0086,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0087,,,positive
+MSG0088,  My   payment   went   through   but   the   order   still   says   unpaid.  ,My payment went through but the order still says unpaid.,billing
+MSG0089,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0090,the replacement arrived with the same defect again.,the replacement arrived with the same defect again.,damaged_item
+MSG0091,I CANNOT RESET MY PASSWORD BECAUSE THE LINK HAS EXPIRED.!!!,I CANNOT RESET MY PASSWORD BECAUSE THE LINK HAS EXPIRED.!,technical
+MSG0092,"The support agent resolved my issue quickly, thank you. http://example.invalid/ticket","The support agent resolved my issue quickly, thank you. http://example.invalid/ticket",positive
+MSG0093,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,
+MSG0094,The courier left the parcel outside in the rain.,The courier left the parcel outside in the rain.,delivery_delay
+MSG0095,the website shows a blank page after i click checkout. #urgent @support,the website shows a blank page after i click checkout. #urgent @support,technical
+MSG0096,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0097,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0098,THE PACKAGE CAME EARLY AND EVERYTHING WAS PACKED CAREFULLY.,THE PACKAGE CAME EARLY AND EVERYTHING WAS PACKED CAREFULLY.,positive
+MSG0099,"  I   was   charged   twice   for   the   same   order,   please   check.  ","I was charged twice for the same order, please check.",billing
+MSG0100,the app keeps crashing when i try to track my order.,the app keeps crashing when i try to track my order.,technical
+MSG0101,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0102,N0 0ne answered the supp0rt call; I need a refund.,N0 0ne answered the supp0rt call; I need a refund.,support
+MSG0103,The product quality is excellent and works as expected.,The product quality is excellent and works as expected.,positive
+MSG0104,My payment went through but the order still says unpaid.!!!,My payment went through but the order still says unpaid.!,billing
+MSG0105,TRACKING HAS NOT CHANGED FOR THREE DAYS.,TRACKING HAS NOT CHANGED FOR THREE DAYS.,delivery_delay
+MSG0106,The replacement arrived with the same defect again.,The replacement arrived with the same defect again.,damaged_item
+MSG0107,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0108,"The support agent resolved my issue quickly, thank you.","The support agent resolved my issue quickly, thank you.",positive
+MSG0109,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,billing
+MSG0110,  the   courier   left   the   parcel   outside   in   the   rain.  ,the courier left the parcel outside in the rain.,delivery_delay
+MSG0111,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0112,I HAVE CONTACTED SUPPORT THREE TIMES WITHOUT A RESPONSE.,I HAVE CONTACTED SUPPORT THREE TIMES WITHOUT A RESPONSE.,support
+MSG0113,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0114,The package came early and everything was packed carefully. #urgent @support,The package came early and everything was packed carefully. #urgent @support,positive
+MSG0115,"i was charged twice for the same order, please check. http://example.invalid/ticket","i was charged twice for the same order, please check. http://example.invalid/ticket",billing
+MSG0116,,,technical
+MSG0117,The item is broken and one part is missing from the box.!!!,The item is broken and one part is missing from the box.!,damaged_item
+MSG0118,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0119,THE PRODUCT QUALITY IS EXCELLENT AND WORKS AS EXPECTED.,THE PRODUCT QUALITY IS EXCELLENT AND WORKS AS EXPECTED.,positive
+MSG0120,my payment went through but the order still says unpaid.,my payment went through but the order still says unpaid.,billing
+MSG0121,  Tracking   has   not   changed   for   three   days.  ,Tracking has not changed for three days.,delivery_delay
+MSG0122,The replacement arrived with the same defect again.,The replacement arrived with the same defect again.,damaged_item
+MSG0123,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0124,"The support agent resolved my issue quickly, thank you.","The support agent resolved my issue quickly, thank you.",
+MSG0125,refund promised last week has not reached my account.,refund promised last week has not reached my account.,billing
+MSG0126,THE COURIER LEFT THE PARCEL OUTSIDE IN THE RAIN.,THE COURIER LEFT THE PARCEL OUTSIDE IN THE RAIN.,delivery_delay
+MSG0127,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0128,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0129,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0130,the package came early and everything was packed carefully.!!!,the package came early and everything was packed carefully.!,positive
+MSG0131,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0132,  The   app   keeps   crashing   when   I   try   to   track   my   order.  ,The app keeps crashing when I try to track my order.,technical
+MSG0133,THE ITEM IS BROKEN AND ONE PART IS MISSING FROM THE BOX. #urgent @support,THE ITEM IS BROKEN AND ONE PART IS MISSING FROM THE BOX. #urgent @support,damaged_item
+MSG0134,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0135,the product quality is excellent and works as expected.,the product quality is excellent and works as expected.,positive
+MSG0136,My payment went thr0ugh but the 0rder still says unpaid.,My payment went thr0ugh but the 0rder still says unpaid.,billing
+MSG0137,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0138,The replacement arrived with the same defect again. http://example.invalid/ticket,The replacement arrived with the same defect again. http://example.invalid/ticket,damaged_item
+MSG0139,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0140,"THE SUPPORT AGENT RESOLVED MY ISSUE QUICKLY, THANK YOU.","THE SUPPORT AGENT RESOLVED MY ISSUE QUICKLY, THANK YOU.",positive
+MSG0141,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,billing
+MSG0142,The courier left the parcel outside in the rain.,The courier left the parcel outside in the rain.,delivery_delay
+MSG0143,  The   website   shows   a   blank   page   after   I   click   checkout.  !!!,The website shows a blank page after I click checkout. !,technical
+MSG0144,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0145,,,delivery_delay
+MSG0146,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0147,"I WAS CHARGED TWICE FOR THE SAME ORDER, PLEASE CHECK.","I WAS CHARGED TWICE FOR THE SAME ORDER, PLEASE CHECK.",billing
+MSG0148,The app keeps crashing when I try to track my order.,The app keeps crashing when I try to track my order.,technical
+MSG0149,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0150,no one answered the support call; i need a refund.,no one answered the support call; i need a refund.,support
+MSG0151,The product quality is excellent and works as expected.,The product quality is excellent and works as expected.,positive
+MSG0152,My payment went through but the order still says unpaid. #urgent @support,My payment went through but the order still says unpaid. #urgent @support,billing
+MSG0153,Tracking has n0t changed f0r three days.,Tracking has n0t changed f0r three days.,delivery_delay
+MSG0154,  THE   REPLACEMENT   ARRIVED   WITH   THE   SAME   DEFECT   AGAIN.  ,THE REPLACEMENT ARRIVED WITH THE SAME DEFECT AGAIN.,damaged_item
+MSG0155,i cannot reset my password because the link has expired.,i cannot reset my password because the link has expired.,
+MSG0156,"The support agent resolved my issue quickly, thank you.!!!","The support agent resolved my issue quickly, thank you.!",positive
+MSG0157,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,billing
+MSG0158,The courier left the parcel outside in the rain.,The courier left the parcel outside in the rain.,delivery_delay
+MSG0159,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0160,i have contacted support three times without a response.,i have contacted support three times without a response.,support
+MSG0161,THE DELIVERY ARRIVED TWO HOURS LATE AND THE BOX WAS WET. http://example.invalid/ticket,THE DELIVERY ARRIVED TWO HOURS LATE AND THE BOX WAS WET. http://example.invalid/ticket,delivery_delay
+MSG0162,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0163,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0164,The app keeps crashing when I try to track my order.,The app keeps crashing when I try to track my order.,technical
+MSG0165,  the   item   is   broken   and   one   part   is   missing   from   the   box.  ,the item is broken and one part is missing from the box.,damaged_item
+MSG0166,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0167,The product quality is excellent and works as expected.,The product quality is excellent and works as expected.,positive
+MSG0168,MY PAYMENT WENT THROUGH BUT THE ORDER STILL SAYS UNPAID.,MY PAYMENT WENT THROUGH BUT THE ORDER STILL SAYS UNPAID.,billing
+MSG0169,Tracking has not changed for three days.!!!,Tracking has not changed for three days.!,delivery_delay
+MSG0170,the replacement arrived with the same defect again.,the replacement arrived with the same defect again.,damaged_item
+MSG0171,I cannot reset my password because the link has expired. #urgent @support,I cannot reset my password because the link has expired. #urgent @support,technical
+MSG0172,"The support agent resolved my issue quickly, thank you.","The support agent resolved my issue quickly, thank you.",positive
+MSG0173,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,billing
+MSG0174,,,delivery_delay
+MSG0175,THE WEBSITE SHOWS A BLANK PAGE AFTER I CLICK CHECKOUT.,THE WEBSITE SHOWS A BLANK PAGE AFTER I CLICK CHECKOUT.,technical
+MSG0176,  I   have   contacted   support   three   times   without   a   response.  ,I have contacted support three times without a response.,support
+MSG0177,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0178,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0179,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0180,the app keeps crashing when i try to track my order.,the app keeps crashing when i try to track my order.,technical
+MSG0181,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0182,NO ONE ANSWERED THE SUPPORT CALL; I NEED A REFUND.!!!,NO ONE ANSWERED THE SUPPORT CALL; I NEED A REFUND.!,support
+MSG0183,The product quality is excellent and works as expected.,The product quality is excellent and works as expected.,positive
+MSG0184,My payment went through but the order still says unpaid. http://example.invalid/ticket,My payment went through but the order still says unpaid. http://example.invalid/ticket,billing
+MSG0185,tracking has not changed for three days.,tracking has not changed for three days.,delivery_delay
+MSG0186,The replacement arrived with the same defect again.,The replacement arrived with the same defect again.,
+MSG0187,  I   cann0t   reset   my   passw0rd   because   the   link   has   expired.  ,I cann0t reset my passw0rd because the link has expired.,technical
+MSG0188,"The support agent resolved my issue quickly, thank you.","The support agent resolved my issue quickly, thank you.",positive
+MSG0189,REFUND PROMISED LAST WEEK HAS NOT REACHED MY ACCOUNT.,REFUND PROMISED LAST WEEK HAS NOT REACHED MY ACCOUNT.,billing
+MSG0190,the courier left the parcel outside in the rain. #urgent @support,the courier left the parcel outside in the rain. #urgent @support,delivery_delay
+MSG0191,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0192,I have contacted support three times without a response.,I have contacted support three times without a response.,support
+MSG0193,The delivery arrived two hours late and the box was wet.,The delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0194,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0195,"i was charged twice for the same order, please check.!!!","i was charged twice for the same order, please check.!",billing
+MSG0196,THE APP KEEPS CRASHING WHEN I TRY TO TRACK MY ORDER.,THE APP KEEPS CRASHING WHEN I TRY TO TRACK MY ORDER.,technical
+MSG0197,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0198,  No   one   answered   the   support   call;   I   need   a   refund.  ,No one answered the support call; I need a refund.,support
+MSG0199,The product quality is excellent and works as expected.,The product quality is excellent and works as expected.,positive
+MSG0200,my payment went through but the order still says unpaid.,my payment went through but the order still says unpaid.,billing
+MSG0201,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0202,The replacement arrived with the same defect again.,The replacement arrived with the same defect again.,damaged_item
+MSG0203,,,technical
+MSG0204,"The supp0rt agent res0lved my issue quickly, thank y0u.","The supp0rt agent res0lved my issue quickly, thank y0u.",positive
+MSG0205,refund promised last week has not reached my account.,refund promised last week has not reached my account.,billing
+MSG0206,The courier left the parcel outside in the rain.,The courier left the parcel outside in the rain.,delivery_delay
+MSG0207,The website shows a blank page after I click checkout. http://example.invalid/ticket,The website shows a blank page after I click checkout. http://example.invalid/ticket,technical
+MSG0208,I have contacted support three times without a response.!!!,I have contacted support three times without a response.!,support
+MSG0209,  The   delivery   arrived   two   hours   late   and   the   box   was   wet.   #urgent @support,The delivery arrived two hours late and the box was wet. #urgent @support,delivery_delay
+MSG0210,THE PACKAGE CAME EARLY AND EVERYTHING WAS PACKED CAREFULLY.,THE PACKAGE CAME EARLY AND EVERYTHING WAS PACKED CAREFULLY.,positive
+MSG0211,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0212,The app keeps crashing when I try to track my order.,The app keeps crashing when I try to track my order.,technical
+MSG0213,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0214,No one answered the support call; I need a refund.,No one answered the support call; I need a refund.,support
+MSG0215,the product quality is excellent and works as expected.,the product quality is excellent and works as expected.,positive
+MSG0216,My payment went through but the order still says unpaid.,My payment went through but the order still says unpaid.,billing
+MSG0217,TRACKING HAS NOT CHANGED FOR THREE DAYS.,TRACKING HAS NOT CHANGED FOR THREE DAYS.,
+MSG0218,The replacement arrived with the same defect again.,The replacement arrived with the same defect again.,damaged_item
+MSG0219,I cannot reset my password because the link has expired.,I cannot reset my password because the link has expired.,technical
+MSG0220,"  the   support   agent   resolved   my   issue   quickly,   thank   you.  ","the support agent resolved my issue quickly, thank you.",positive
+MSG0221,Refund pr0mised last week has n0t reached my acc0unt.!!!,Refund pr0mised last week has n0t reached my acc0unt.!,billing
+MSG0222,The courier left the parcel outside in the rain.,The courier left the parcel outside in the rain.,delivery_delay
+MSG0223,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0224,I HAVE CONTACTED SUPPORT THREE TIMES WITHOUT A RESPONSE.,I HAVE CONTACTED SUPPORT THREE TIMES WITHOUT A RESPONSE.,support
+MSG0225,the delivery arrived two hours late and the box was wet.,the delivery arrived two hours late and the box was wet.,delivery_delay
+MSG0226,The package came early and everything was packed carefully.,The package came early and everything was packed carefully.,positive
+MSG0227,"I was charged twice for the same order, please check.","I was charged twice for the same order, please check.",billing
+MSG0228,The app keeps crashing when I try to track my order. #urgent @support,The app keeps crashing when I try to track my order. #urgent @support,technical
+MSG0229,The item is broken and one part is missing from the box.,The item is broken and one part is missing from the box.,damaged_item
+MSG0230,no one answered the support call; i need a refund. http://example.invalid/ticket,no one answered the support call; i need a refund. http://example.invalid/ticket,support
+MSG0231,  THE   PRODUCT   QUALITY   IS   EXCELLENT   AND   WORKS   AS   EXPECTED.  ,THE PRODUCT QUALITY IS EXCELLENT AND WORKS AS EXPECTED.,positive
+MSG0232,,,billing
+MSG0233,Tracking has not changed for three days.,Tracking has not changed for three days.,delivery_delay
+MSG0234,The replacement arrived with the same defect again.!!!,The replacement arrived with the same defect again.!,damaged_item
+MSG0235,i cannot reset my password because the link has expired.,i cannot reset my password because the link has expired.,technical
+MSG0236,"The support agent resolved my issue quickly, thank you.","The support agent resolved my issue quickly, thank you.",positive
+MSG0237,Refund promised last week has not reached my account.,Refund promised last week has not reached my account.,billing
+MSG0238,THE COURIER LEFT THE PARCEL OUTSIDE IN THE RAIN.,THE COURIER LEFT THE PARCEL OUTSIDE IN THE RAIN.,delivery_delay
+MSG0239,The website shows a blank page after I click checkout.,The website shows a blank page after I click checkout.,technical
+MSG0240,i have contacted support three times without a response.,i have contacted support three times without a response.,support
