@@ -1,0 +1,8 @@
+{
+  "recording_id": "REC001",
+  "method": "5-sample median filter (scipy.signal.medfilt)",
+  "window_size_samples": 5,
+  "sample_order": "sorted by sample_index within the selected recording",
+  "missing_values_before_filter": "interpolated within this recording for filtering; raw column retained",
+  "scope": "only the selected recording is filtered; other recordings are unchanged"
+}

@@ -1,0 +1,15 @@
+{
+  "output_size_height_width": [
+    128,
+    128
+  ],
+  "colour_channels": "RGB",
+  "array_dtype": "uint8",
+  "pixel_range": [
+    0,
+    255
+  ],
+  "resampling": "Pillow bilinear",
+  "transformation_example": "horizontal flip shown separately for one example per label",
+  "original_files_modified": false
+}
